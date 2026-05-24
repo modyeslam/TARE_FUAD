@@ -1,0 +1,266 @@
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QR MOD | Happy Birthday</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Cairo',sans-serif;
+    }body{
+  background:#050505;
+  color:white;
+  overflow-x:hidden;
+  min-height:100vh;
+  position:relative;
+}
+
+body::before{
+  content:'';
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:radial-gradient(circle at center, rgba(255,0,0,0.25), transparent 60%);
+  z-index:-2;
+}
+
+.particles span{
+  position:absolute;
+  width:8px;
+  height:8px;
+  background:#ff2d55;
+  border-radius:50%;
+  box-shadow:0 0 10px #ff2d55;
+  animation:float 8s linear infinite;
+  opacity:.7;
+}
+
+@keyframes float{
+  from{
+    transform:translateY(100vh) scale(0);
+  }
+  to{
+    transform:translateY(-120vh) scale(1);
+  }
+}
+
+.container{
+  width:100%;
+  max-width:1200px;
+  margin:auto;
+  padding:20px;
+  text-align:center;
+}
+
+.logo{
+  width:150px;
+  margin:30px auto 10px;
+  filter:drop-shadow(0 0 20px red);
+  animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+  0%,100%{transform:scale(1);}
+  50%{transform:scale(1.08);}
+}
+
+.main-title{
+  font-size:3rem;
+  color:#ff2d55;
+  text-shadow:0 0 20px red;
+  font-weight:900;
+  margin-top:10px;
+}
+
+.sub{
+  margin-top:10px;
+  color:#ddd;
+  font-size:1.2rem;
+}
+
+.photo-card{
+  width:320px;
+  margin:50px auto;
+  padding:12px;
+  border-radius:25px;
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(255,0,0,.3);
+  box-shadow:0 0 30px rgba(255,0,0,.4);
+  transition:.4s;
+}
+
+.photo-card:hover{
+  transform:translateY(-8px) scale(1.02);
+  cursor:pointer;
+}
+
+.photo-card img{
+  width:100%;
+  border-radius:20px;
+}
+
+.message{
+  display:none;
+  opacity:0;
+  transition:0.5s;
+
+  max-width:850px;
+  margin:40px auto;
+  line-height:2.2;
+  font-size:1.2rem;
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(255,255,255,0.08);
+  padding:35px;
+  border-radius:30px;
+  box-shadow:0 0 30px rgba(255,0,0,.15);
+  animation:fadeIn 2s ease;
+}
+
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(40px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+.message h2{
+  color:#ff2d55;
+  margin-bottom:25px;
+  font-size:2rem;
+}
+
+.signature{
+  margin-top:30px;
+  color:#ff2d55;
+  font-size:1.5rem;
+  font-weight:bold;
+}
+
+.buttons{
+  margin:50px 0;
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:15px 35px;
+  border-radius:50px;
+  text-decoration:none;
+  color:white;
+  background:#ff2d55;
+  font-size:1rem;
+  font-weight:bold;
+  transition:.3s;
+  box-shadow:0 0 20px rgba(255,0,0,.5);
+}
+
+.btn:hover{
+  transform:translateY(-5px) scale(1.05);
+  background:#ff0037;
+}
+
+footer{
+  margin-top:40px;
+  padding:20px;
+  color:#aaa;
+  font-size:.95rem;
+}
+
+.birthday{
+  font-size:4rem;
+  margin-top:25px;
+  animation:spin 4s linear infinite;
+  display:inline-block;
+}
+
+@keyframes spin{
+  from{transform:rotate(0deg);}
+  to{transform:rotate(360deg);}
+}
+
+@media(max-width:768px){
+  .main-title{
+    font-size:2.2rem;
+  }
+
+  .message{
+    font-size:1rem;
+    padding:25px;
+  }
+
+  .photo-card{
+    width:90%;
+  }
+}
+
+  </style>
+</head>
+<body><div class="particles">
+  <span style="left:5%; animation-delay:0s"></span>
+  <span style="left:15%; animation-delay:2s"></span>
+  <span style="left:30%; animation-delay:4s"></span>
+  <span style="left:50%; animation-delay:1s"></span>
+  <span style="left:70%; animation-delay:5s"></span>
+  <span style="left:90%; animation-delay:3s"></span>
+</div><div class="container">  <h1 class="main-title">كل سنة وإنت طيب يا فؤش ❤️</h1>
+  <p class="sub">Birthday Special Website 🎉</p>  <div class="birthday">🎂</div>  <div class="photo-card" onclick="showMessage()">
+    <img src="https://www.image2url.com/r2/default/images/1779585613475-f314d080-c1d6-45ab-a3f9-d1f564a8dbaa.jpg" alt="birthday photo">
+  </div>  <div class="message">
+    <h2>إلى فؤش ❤️</h2><p>
+  ها نحن وصلنا إلى النهاية يا صديقي... أهلاً بيك يا فؤش ❤️<br><br>
+
+  عامل إيه... مدوخني وشايل مسؤوليتك وحاسس إني خلفتك رغم إني أكبر منك بسنة 😅<br>
+  بس نعمل إيه... دي هي الأخوة الحقيقية.<br><br>
+
+  يمكن كتير يا صديقي بيحسدوا... ولكن عاوز أقولك حاجة:<br>
+  مهما أنا بعدت عنك، وإنت بعيد عني وعن عيني، هفضل أحبك برضو ❤️<br>
+  وتفضل فؤش اللي حبيته... الهادي اللي كان النائب بتاعي.<br><br>
+
+  يمكن مش عاوز أتكلم كتير يا صديقي...<br>
+  بس دا عيد ميلادك ومش ضامن بكرة بصراحة هنكون سوا ولا اتفرقنا...<br><br>
+
+  اتأكد يا رفيقي إني هفضل أحميك وأكون سندك دايمًا ❤️
+</p>
+
+<div class="signature">
+  أخـــــــــــــــــــــــــــــــــــــوك ✨<br>
+  <span style="font-size:2rem; color:gold; text-shadow:0 0 15px gold, 0 0 25px #ffcc00; letter-spacing:2px;">
+    ✦ طــارق عــلاء ✦
+  </span>
+</div>
+
+  </div>  <div class="buttons">
+    <a class="btn" href="https://wa.me/201550325812" target="_blank">تواصل واتساب</a>
+    <a class="btn" href="https://www.facebook.com/share/1GHJhkLbRd/" target="_blank">فيسبوك</a>
+  </div>  <footer>
+    <img class="logo" src="https://www.image2url.com/r2/default/images/1779584706080-6ca08fcb-18dc-4d02-85d9-abc34d5f8a62.png" alt="QR MOD Logo" style="width:90px; margin-bottom:10px;">
+    <div style="font-size:1.7rem; color:#ff2d55; font-weight:900; text-shadow:0 0 15px red;">
+      QR MOD
+    </div>
+    <div style="margin-top:10px; color:#aaa;">
+      Made With ❤️ By QR MOD
+    </div>
+  </footer></div><audio autoplay loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8c8a73467.mp3?filename=happy-birthday-to-you-piano-version-13976.mp3" type="audio/mpeg">
+</audio><script>
+function showMessage(){
+  const msg = document.querySelector('.message');
+  if(msg.style.display === 'block'){
+    msg.style.display = 'none';
+    msg.style.opacity = '0';
+  }else{
+    msg.style.display = 'block';
+    setTimeout(()=>{
+      msg.style.opacity = '1';
+    },100);
+    msg.scrollIntoView({behavior:'smooth'});
+  }
+}
+</script></body>
+</html>
